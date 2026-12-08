@@ -33,5 +33,7 @@ I work at the intersection of distributed services, performance engineering, and
 
 | Project | Description |
 | --- | --- |
+| [Personal Blog](https://vtroiswhite.github.io/) | My personal blog. |
 | [vtrois-java-node](https://github.com/vtroisWhite/vtrois-java-node) | A curated collection of production-inspired Java backend patterns spanning web pipelines, data access, logging, automation, and framework edge cases. |
 | [vtrois-sentinel](https://github.com/vtroisWhite/vtrois-sentinel) | A Sentinel 1.8.6 dashboard extension with Nacos/ZooKeeper-backed rule persistence, centralized client configuration, and a runnable integration demo. |
+| [Gojuon Game（五十音）](https://vtroiswhite.github.io/gojuon-game/) | A Japanese kana practice game for learning hiragana and katakana at your own pace. |
